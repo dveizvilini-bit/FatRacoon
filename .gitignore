@@ -1,0 +1,34 @@
+# Сборка и артефакты
+/target/
+**/target/
+
+# Локальные настройки и данные
+settings.json
+*.log
+sessions/
+history/
+credentials/
+auth.json
+
+# Секреты
+.env
+.env.*
+*.pem
+*.key
+
+# Временные файлы и кэш
+*.tmp
+*.temp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Результаты разбора exe
+extracted/
+*.rgba
+!ui/fat-racoon-256.rgba
+
+# Редакторы
+.vscode/
+.idea/
